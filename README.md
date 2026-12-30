@@ -8,8 +8,9 @@ A small romantic interactive website built with HTML, CSS and JavaScript.
 - `script.js` — question, YES/NO actions, letter text and typing effect
 
 ## Run locally
-1. Open this folder in VS Code.
-2. Open `index.html` with the Live Server extension, or open the file directly in a browser.
+1. Run `npm install` in this folder.
+2. Run `npm run dev`.
+3. Open the local URL printed by Vite (usually `http://localhost:5173`).
 
 ## Personalize the website
 Open `script.js` and edit the `content` object near the top:
