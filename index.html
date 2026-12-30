@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f4">
+  <title>A Little Surprise ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient-hearts" id="ambientHearts" aria-hidden="true"></div>
+
+  <main class="page">
+    <section class="panel screen" id="questionScreen">
+      <div class="top-heart" aria-hidden="true">♡</div>
+      <p class="eyebrow">A LITTLE QUESTION FOR YOU</p>
+      <h1 id="question">Can we start this year's first moment together?</h1>
+      <p class="subtitle">I made a little something just for you.</p>
+      <div class="actions">
+        <button class="button yes-button" id="yesBtn" type="button">YES ❤️</button>
+        <button class="button no-button" id="noBtn" type="button">NO 🙈</button>
+      </div>
+      <p class="tiny-note">Whatever your answer, there's a message from my heart.</p>
+    </section>
+
+    <section class="panel screen hidden" id="letterScreen" aria-live="polite">
+      <div class="letter-paper">
+        <span class="scroll-roller scroll-roller-top" aria-hidden="true"></span>
+        <h2 id="letterHeading">Sample Text</h2>
+        <p id="letterText" class="letter-text"></p><span class="cursor" id="cursor" aria-hidden="true">|</span>
+        <span class="scroll-roller scroll-roller-bottom" aria-hidden="true"></span>
+      </div>
+      <button class="button restart-button" id="restartBtn" type="button">Read again ↻</button>
+    </section>
+
+    <section class="panel screen hidden" id="yesScreen" aria-live="polite">
+      <div class="celebration" aria-hidden="true">🥹❤️✨</div>
+      <p class="eyebrow">THAT MADE ME SMILE</p>
+      <h1>YOU SAID YES!</h1>
+      <p class="yes-message" id="yesMessage"></p>
+      <button class="button restart-button" id="yesRestartBtn" type="button">Start again ↻</button>
+    </section>
+  </main>
+
+  <footer>Made with care, just for you ♡</footer>
+  <noscript>
+    <style>
+      #questionScreen { display: block; }
+      #letterScreen, #yesScreen { display: none; }
+      .actions { display: none; }
+    </style>
+  </noscript>
+  <script src="script.js" defer></script>
+</body>
+</html>
