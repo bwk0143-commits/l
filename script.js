@@ -14,6 +14,8 @@ countless smiles and unforgettable memories.
 
 Happy New Year, my dearest one! 🥹❤️`,
 
+  letterHeading: "My Dearest One",
+
   noLetter: `My Dearest One,
 
 I don't know how to put all my feelings into words,
@@ -46,6 +48,7 @@ Someone who cares about you ❤️`,
 const questionScreen = document.getElementById("questionScreen");
 const letterScreen = document.getElementById("letterScreen");
 const yesScreen = document.getElementById("yesScreen");
+const letterHeading = document.getElementById("letterHeading");
 const letterText = document.getElementById("letterText");
 const cursor = document.getElementById("cursor");
 const heartsContainer = document.getElementById("ambientHearts");
@@ -53,9 +56,11 @@ const heartsContainer = document.getElementById("ambientHearts");
 let typingTimer = null;
 let heartTimer = null;
 let currentIndex = 0;
+const letterCharacters = Array.from(content.noLetter);
 
 document.getElementById("question").textContent = content.question;
 document.getElementById("yesMessage").textContent = content.yesMessage;
+letterHeading.textContent = content.letterHeading;
 
 document.getElementById("noBtn").addEventListener("click", () => {
   stopAnimations();
@@ -89,13 +94,13 @@ function startLetter() {
 }
 
 function typeNextCharacter() {
-  if (currentIndex >= content.noLetter.length) {
+  if (currentIndex >= letterCharacters.length) {
     cursor.style.display = "none";
     typingTimer = null;
     return;
   }
 
-  letterText.textContent += content.noLetter[currentIndex];
+  letterText.textContent += letterCharacters[currentIndex];
   currentIndex += 1;
 
   typingTimer = setTimeout(typeNextCharacter, content.typingSpeed);
